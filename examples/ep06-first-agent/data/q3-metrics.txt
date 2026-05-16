@@ -1,0 +1,5 @@
+ACME Corp — Q3 internal metrics (sample data, fictional)
+
+Revenue: 482000
+Operating costs: 357000
+Headcount: 14

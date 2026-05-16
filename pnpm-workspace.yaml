@@ -1,0 +1,3 @@
+packages:
+  - "examples/*"
+  # ai-digest joins the workspace when it gets a package.json (Chapter 3).

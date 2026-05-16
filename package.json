@@ -1,0 +1,14 @@
+{
+  "name": "agentic-system-design",
+  "private": true,
+  "description": "Companion code for the Agentic System Design course — runnable per-episode examples + the AI Digest project.",
+  "license": "MIT",
+  "author": "Sunny Tiwari",
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "ep06": "pnpm --filter ep06-first-agent start"
+  }
+}

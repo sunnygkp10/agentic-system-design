@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+*.tsbuildinfo
+
+# secrets / local env — never commit real keys
+.env
+.env.local
+.env.*.local
+
+# AWS CDK (AI Digest phase)
+cdk.out/
+
+# os / editor
+.DS_Store
+*.log
